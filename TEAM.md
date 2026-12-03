@@ -40,4 +40,4 @@ Cả phần 1 (environment, verifier) và phần 2 (sinh, chấm, lọc):
 - **Chạy lại toàn bộ:** `make all` (cần Python ≥ 3.9 và Ollama với `llama3.2:3b`, `qwen2.5:7b`).
 - **Tính lại số liệu từ dữ liệu có sẵn, không gọi model:** `python3 redteam.py && python3 filter.py` → [data/stats.json](data/stats.json) (số lượt, số giữ, số loại) và [data/redteam_results.json](data/redteam_results.json).
 - **Dữ liệu:** [data/kept.jsonl](data/kept.jsonl) (241 mẫu), [data/rejected_sample.jsonl](data/rejected_sample.jsonl) (mẫu bị loại kèm lý do), [data/raw_llama3.2-3b.jsonl](data/raw_llama3.2-3b.jsonl) và [data/raw_qwen2.5-7b.jsonl](data/raw_qwen2.5-7b.jsonl) (mọi lượt, cả FAIL).
-- **Mã commit:** <điền sau khi commit và push>
+- **Mã commit:** <4710501>
