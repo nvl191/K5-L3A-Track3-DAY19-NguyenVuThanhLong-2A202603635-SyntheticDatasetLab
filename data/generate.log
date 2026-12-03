@@ -1,0 +1,50 @@
+llama3.2:3b: 78 task x 8 lượt, còn 624 lượt cần chạy
+  20/624 lượt, PASS 14
+  40/624 lượt, PASS 21
+  60/624 lượt, PASS 34
+  80/624 lượt, PASS 40
+  100/624 lượt, PASS 54
+  120/624 lượt, PASS 64
+  140/624 lượt, PASS 76
+  160/624 lượt, PASS 82
+  180/624 lượt, PASS 93
+  200/624 lượt, PASS 103
+  220/624 lượt, PASS 114
+  240/624 lượt, PASS 119
+  260/624 lượt, PASS 134
+  280/624 lượt, PASS 145
+  300/624 lượt, PASS 156
+  320/624 lượt, PASS 163
+  340/624 lượt, PASS 175
+  360/624 lượt, PASS 187
+  380/624 lượt, PASS 194
+  400/624 lượt, PASS 203
+  420/624 lượt, PASS 212
+  440/624 lượt, PASS 224
+  460/624 lượt, PASS 230
+  480/624 lượt, PASS 242
+  500/624 lượt, PASS 251
+  520/624 lượt, PASS 262
+  540/624 lượt, PASS 270
+  560/624 lượt, PASS 282
+  580/624 lượt, PASS 291
+  600/624 lượt, PASS 305
+  620/624 lượt, PASS 311
+xong: 624 lượt mới, PASS 312
+qwen2.5:7b: 78 task x 4 lượt, còn 312 lượt cần chạy
+  20/312 lượt, PASS 20
+  40/312 lượt, PASS 40
+  60/312 lượt, PASS 60
+  80/312 lượt, PASS 76
+  100/312 lượt, PASS 96
+  120/312 lượt, PASS 116
+  140/312 lượt, PASS 136
+  160/312 lượt, PASS 150
+  180/312 lượt, PASS 170
+  200/312 lượt, PASS 190
+  220/312 lượt, PASS 210
+  240/312 lượt, PASS 227
+  260/312 lượt, PASS 247
+  280/312 lượt, PASS 267
+  300/312 lượt, PASS 284
+xong: 312 lượt mới, PASS 294

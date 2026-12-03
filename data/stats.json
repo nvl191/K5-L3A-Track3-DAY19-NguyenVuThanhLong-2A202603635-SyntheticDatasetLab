@@ -1,0 +1,103 @@
+{
+  "verifier_snapshots": 8,
+  "tasks_total": 78,
+  "regrade_changed_verdict": 1,
+  "models": {
+    "llama3.2:3b": {
+      "tasks": 78,
+      "k_per_task": 8,
+      "runs": 624,
+      "pass": 311,
+      "pass_rate": 0.498,
+      "kept_after_dedupe": 138,
+      "post_filter_removed": 2,
+      "duplicates_dropped": 171,
+      "tasks_with_at_least_one_pass": 59,
+      "tasks_mixed_pass_and_fail": 43,
+      "tasks_all_pass": 16,
+      "tasks_all_fail": 19,
+      "mixed_predicted_if_same_p_for_all_tasks": 77.4,
+      "pass_rate_by_tier": {
+        "1": {
+          "runs": 160,
+          "pass": 117,
+          "pass_rate": 0.731
+        },
+        "2": {
+          "runs": 160,
+          "pass": 67,
+          "pass_rate": 0.419
+        },
+        "3": {
+          "runs": 160,
+          "pass": 106,
+          "pass_rate": 0.662
+        },
+        "4": {
+          "runs": 144,
+          "pass": 21,
+          "pass_rate": 0.146
+        }
+      },
+      "fail_reasons": {
+        "error": 177,
+        "mismatch": 136
+      }
+    },
+    "qwen2.5:7b": {
+      "tasks": 78,
+      "k_per_task": 4,
+      "runs": 312,
+      "pass": 294,
+      "pass_rate": 0.942,
+      "kept_after_dedupe": 103,
+      "post_filter_removed": 0,
+      "duplicates_dropped": 191,
+      "tasks_with_at_least_one_pass": 78,
+      "tasks_mixed_pass_and_fail": 11,
+      "tasks_all_pass": 67,
+      "tasks_all_fail": 0,
+      "mixed_predicted_if_same_p_for_all_tasks": 16.5,
+      "pass_rate_by_tier": {
+        "1": {
+          "runs": 80,
+          "pass": 80,
+          "pass_rate": 1.0
+        },
+        "2": {
+          "runs": 80,
+          "pass": 80,
+          "pass_rate": 1.0
+        },
+        "3": {
+          "runs": 80,
+          "pass": 80,
+          "pass_rate": 1.0
+        },
+        "4": {
+          "runs": 72,
+          "pass": 54,
+          "pass_rate": 0.75
+        }
+      },
+      "fail_reasons": {
+        "error": 15,
+        "mismatch": 3
+      }
+    }
+  },
+  "kept_total": 241,
+  "kept_by_tier": {
+    "1": 25,
+    "2": 49,
+    "3": 117,
+    "4": 50
+  },
+  "rejected_total": 695,
+  "rejected_by_reason": {
+    "duplicate": 362,
+    "error": 192,
+    "mismatch": 139,
+    "post_filter": 2
+  }
+}

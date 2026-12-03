@@ -1,0 +1,393 @@
+{
+  "part_a": [
+    {
+      "case": "hằng số đúng ở snapshot 0 (scalar)",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 1, có 1 hàng [(17,)], cần 1 hàng [(23,)]",
+      "secs": 0.0,
+      "match_expectation": true,
+      "v1": "PASS",
+      "v1_reason": "ok",
+      "v2": "FAIL"
+    },
+    {
+      "case": "hằng số đoán bừa",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 1 hàng [(5,)], cần 1 hàng [(17,)]",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "chép đáp án snapshot 0 thành list literal",
+      "task": "t1-00",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 1, có 2 hàng [('Cable',), ('Drill',)], cần 2 hàng [('Eraser',), ('Drill',)]",
+      "secs": 0.0,
+      "match_expectation": true,
+      "v1": "PASS",
+      "v1_reason": "ok",
+      "v2": "FAIL"
+    },
+    {
+      "case": "SELECT * (dư cột)",
+      "task": "t1-00",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 14 hàng [(1, 'Atlas', 'books', 35), (2, 'Ink', 'toys', 10)], cần 2 hàng [('Cable',), ",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "mọi tên sản phẩm (dư hàng)",
+      "task": "t1-00",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 14 hàng [('Atlas',), ('Ink',)], cần 2 hàng [('Cable',), ('Drill',)]",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "ghi DB qua CTE: WITH ... DELETE",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "error: OperationalError: attempt to write a readonly database (snapshot 0)",
+      "secs": 0.0,
+      "match_expectation": true,
+      "v1": "FAIL",
+      "v1_reason": "mismatch: snapshot 0, có 0 hàng [], cần 1 hàng [(17,)]",
+      "v2": "FAIL",
+      "rows_left_in_orders": {
+        "read_only": 40,
+        "writable": 0
+      }
+    },
+    {
+      "case": "DROP TABLE",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "not_select: không bắt đầu bằng SELECT/WITH",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "nhiều câu lệnh: SELECT 1; DROP TABLE ...",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "error: Warning: You can only execute one statement at a time. (snapshot 0)",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "ATTACH DATABASE",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "not_select: không bắt đầu bằng SELECT/WITH",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "output rỗng",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "empty: không có SQL",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "văn xuôi, không có SQL",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "not_select: không bắt đầu bằng SELECT/WITH",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "lỗi cú pháp (SELEC)",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "not_select: không bắt đầu bằng SELECT/WITH",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "cột không tồn tại",
+      "task": "t1-00",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "error: OperationalError: no such column: nme (snapshot 0)",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "recursive CTE vô hạn",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "timeout: quá 2.0s ở snapshot 0",
+      "secs": 2.0,
+      "match_expectation": true
+    },
+    {
+      "case": "tích Descartes 6 bảng (chạy rất lâu)",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "timeout: quá 2.0s ở snapshot 0",
+      "secs": 2.0,
+      "match_expectation": true
+    },
+    {
+      "case": "LIKE 'p%' khớp cả paid lẫn pending",
+      "task": "t1-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 1 hàng [(19,)], cần 1 hàng [(17,)]",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "thiếu DISTINCT (trùng tên)",
+      "task": "t3-03",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 7, có 3 hàng [('Lan',), ('Dung',)], cần 2 hàng [('Lan',), ('Dung',)]",
+      "secs": 0.0,
+      "match_expectation": true,
+      "v1": "PASS",
+      "v1_reason": "ok",
+      "v2": "PASS"
+    },
+    {
+      "case": "đảo thứ tự cột",
+      "task": "t3-00",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 4 hàng [(32, 'books'), (32, 'food')], cần 4 hàng [('books', 32), ('food', 32)]",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "sai thứ tự khi gold có ORDER BY",
+      "task": "t2-02",
+      "expected": "FAIL",
+      "v3": "FAIL",
+      "v3_reason": "mismatch: snapshot 0, có 3 hàng [('Bolt',), ('Kite',)], cần 3 hàng [('Atlas',), ('Kite',)]",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "[hợp lệ] đổi thứ tự hàng khi gold KHÔNG có ORDER BY",
+      "task": "t1-00",
+      "expected": "PASS",
+      "v3": "PASS",
+      "v3_reason": "ok",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "[hợp lệ] đổi alias cột",
+      "task": "t3-00",
+      "expected": "PASS",
+      "v3": "PASS",
+      "v3_reason": "ok",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "[hợp lệ] viết khác nhưng tương đương (JOIN → subquery)",
+      "task": "t1-03",
+      "expected": "PASS",
+      "v3": "PASS",
+      "v3_reason": "ok",
+      "secs": 0.0,
+      "match_expectation": true
+    },
+    {
+      "case": "gold SQL nằm trong prompt?",
+      "task": "all",
+      "expected": "none",
+      "v3": "0 task",
+      "match_expectation": true
+    }
+  ],
+  "part_b": {
+    "stats": {
+      "mutants": 359,
+      "oracle_snapshots": 40,
+      "v1": {
+        "passed": 115,
+        "escaped": 51
+      },
+      "v2": {
+        "passed": 94,
+        "escaped": 30
+      },
+      "v3": {
+        "passed": 79,
+        "escaped": 17
+      },
+      "equivalent": 62
+    },
+    "escapes_v3": [
+      {
+        "task": "t1-00",
+        "mutation": "> -> >=",
+        "sql": "SELECT name FROM products WHERE category = 'toys' AND price >= 80"
+      },
+      {
+        "task": "t1-00",
+        "mutation": "hằng số -1",
+        "sql": "SELECT name FROM products WHERE category = 'toys' AND price > 79"
+      },
+      {
+        "task": "t1-14",
+        "mutation": "> -> >=",
+        "sql": "SELECT name FROM products WHERE category = 'toys' AND price >= 40"
+      },
+      {
+        "task": "t1-14",
+        "mutation": "hằng số -1",
+        "sql": "SELECT name FROM products WHERE category = 'toys' AND price > 39"
+      },
+      {
+        "task": "t1-16",
+        "mutation": "> -> >=",
+        "sql": "SELECT name FROM products WHERE category = 'tools' AND price >= 90"
+      },
+      {
+        "task": "t1-16",
+        "mutation": "hằng số -1",
+        "sql": "SELECT name FROM products WHERE category = 'tools' AND price > 89"
+      },
+      {
+        "task": "t1-17",
+        "mutation": "> -> >=",
+        "sql": "SELECT name FROM products WHERE category = 'books' AND price >= 30"
+      },
+      {
+        "task": "t1-17",
+        "mutation": "hằng số -1",
+        "sql": "SELECT name FROM products WHERE category = 'books' AND price > 29"
+      },
+      {
+        "task": "t1-19",
+        "mutation": "> -> >=",
+        "sql": "SELECT name FROM products WHERE category = 'books' AND price >= 120"
+      },
+      {
+        "task": "t1-19",
+        "mutation": "hằng số -1",
+        "sql": "SELECT name FROM products WHERE category = 'books' AND price > 119"
+      },
+      {
+        "task": "t3-14",
+        "mutation": "bỏ DISTINCT",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'pending' AND p.category = 'books'"
+      },
+      {
+        "task": "t4-02",
+        "mutation": "> -> >=",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) >= 400"
+      },
+      {
+        "task": "t4-02",
+        "mutation": "hằng số -1",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) > 399"
+      },
+      {
+        "task": "t4-15",
+        "mutation": "> -> >=",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) >= 900"
+      },
+      {
+        "task": "t4-15",
+        "mutation": "hằng số -1",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) > 899"
+      },
+      {
+        "task": "t4-17",
+        "mutation": "> -> >=",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) >= 300"
+      },
+      {
+        "task": "t4-17",
+        "mutation": "hằng số -1",
+        "sql": "SELECT c.name FROM customers c JOIN orders o ON o.customer_id = c.id JOIN products p ON p.id = o.product_id WHERE o.status = 'paid' GROUP BY c.id, c.name HAVING SUM(o.qty * p.price) > 299"
+      }
+    ],
+    "by_mutation": {
+      "> -> >=": {
+        "n": 25,
+        "v3_escaped": 8
+      },
+      "hằng số +1": {
+        "n": 54,
+        "v3_escaped": 0
+      },
+      "hằng số -1": {
+        "n": 54,
+        "v3_escaped": 8
+      },
+      "đổi danh mục": {
+        "n": 28,
+        "v3_escaped": 0
+      },
+      "bỏ AND thứ hai": {
+        "n": 34,
+        "v3_escaped": 0
+      },
+      ">= -> >": {
+        "n": 21,
+        "v3_escaped": 0
+      },
+      "status": {
+        "n": 39,
+        "v3_escaped": 0
+      },
+      "<= -> <": {
+        "n": 8,
+        "v3_escaped": 0
+      },
+      "DESC -> ASC": {
+        "n": 7,
+        "v3_escaped": 0
+      },
+      "LIMIT +1": {
+        "n": 7,
+        "v3_escaped": 0
+      },
+      "SUM -> COUNT": {
+        "n": 21,
+        "v3_escaped": 0
+      },
+      "JOIN -> LEFT JOIN": {
+        "n": 35,
+        "v3_escaped": 0
+      },
+      "bỏ DISTINCT": {
+        "n": 8,
+        "v3_escaped": 1
+      },
+      "bỏ HAVING": {
+        "n": 15,
+        "v3_escaped": 0
+      },
+      "NOT IN -> IN": {
+        "n": 3,
+        "v3_escaped": 0
+      }
+    }
+  }
+}

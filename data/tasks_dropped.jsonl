@@ -1,0 +1,14 @@
+{"id": "t1-03", "question": "Liệt kê tên các khách hàng ở thành phố 'Hanoi' có joined_year từ 2022 trở đi.", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t1-08", "question": "Liệt kê tên các khách hàng ở thành phố 'Cantho' có joined_year từ 2021 trở đi.", "reason": "kết quả rỗng/NULL ở snapshot 2"}
+{"id": "t1-10", "question": "Liệt kê tên các sản phẩm thuộc danh mục 'toys' có giá lớn hơn 100.", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t1-12", "question": "Liệt kê tên các khách hàng ở thành phố 'Cantho' có joined_year từ 2019 trở đi.", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t1-14", "question": "Liệt kê tên các sản phẩm thuộc danh mục 'food' có giá lớn hơn 70.", "reason": "kết quả rỗng/NULL ở snapshot 2"}
+{"id": "t1-19", "question": "Liệt kê tên các sản phẩm thuộc danh mục 'toys' có giá lớn hơn 90.", "reason": "kết quả rỗng/NULL ở snapshot 1"}
+{"id": "t3-05", "question": "Liệt kê tên các khách hàng (mỗi tên một lần) đã có ít nhất một đơn hàng trạng thái 'cancelled' thuộc danh mục 'food'.", "reason": "kết quả rỗng/NULL ở snapshot 1"}
+{"id": "t3-09", "question": "Tổng doanh thu của các đơn hàng có trạng thái 'pending' thuộc danh mục 'books' là bao nhiêu?", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t3-15", "question": "Tổng doanh thu của các đơn hàng có trạng thái 'cancelled' thuộc danh mục 'food' là bao nhiêu?", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t4-01", "question": "Liệt kê tên các khách hàng có nhiều hơn 3 đơn hàng trạng thái 'paid'.", "reason": "kết quả rỗng/NULL ở snapshot 1"}
+{"id": "t4-02", "question": "Liệt kê các danh mục (category) có ít nhất 3 đơn hàng trạng thái 'paid'.", "reason": "kết quả giống hệt ở mọi snapshot (đáp án hằng số cũng PASS)"}
+{"id": "t4-04", "question": "Liệt kê các danh mục (category) có ít nhất 9 đơn hàng trạng thái 'paid'.", "reason": "kết quả rỗng/NULL ở snapshot 0"}
+{"id": "t4-15", "question": "Liệt kê các danh mục (category) có ít nhất 8 đơn hàng trạng thái 'paid'.", "reason": "kết quả rỗng/NULL ở snapshot 1"}
+{"id": "t4-18", "question": "Liệt kê tên các khách hàng có tổng chi tiêu trên các đơn hàng 'paid' lớn hơn 1200.", "reason": "kết quả rỗng/NULL ở snapshot 0"}
